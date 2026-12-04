@@ -17,10 +17,11 @@
 	"upload_source_maps": true,
 	"d1_databases": [
 		{
-			"binding": "db_belajar",
-			"database_name": "db-belajar",
-			"database_id": "1af9b62e-7e8b-4253-9609-d49e9e80a473",
-			"remote": true
+	"binding": "db_belajar",
+    "database_name": "db-belajar",
+    "database_id": "1af9b62e-7e8b-4253-9609-d49e9e80a473",
+	"remote": true,
+	"migrations_dir": "drizzle"
 		}
 	]
 	/**
